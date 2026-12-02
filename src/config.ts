@@ -12,5 +12,5 @@ export const config = {
   // トップに順番に表示される文字
   typingWords: ["Webサイトを作っています。", "伝わるデザインを。", "安全で速いサイトを。"],
 
-  skills: ["HTML / CSS", "TypeScript", "WordPress", "Figma", "Java", "Arduino"],
+  skills: ["HTML / CSS", "TypeScript", "JavaScript", "Java", "Arduino", "WordPress", "C"],
 };
