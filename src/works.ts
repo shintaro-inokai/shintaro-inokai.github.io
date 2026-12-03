@@ -25,6 +25,7 @@ export const works: Work[] = [
     image: "images/clinic.png",
     url: "https://shintaro-inokai.github.io/sample-sites/01-clinic/",
   },
+  
   {
     title: "間取設計室",
     category: "Web制作",
@@ -55,6 +56,7 @@ export const works: Work[] = [
     image: "images/yakiniku.png",
     url: "https://shintaro-inokai.github.io/sample-sites/04-yakiniku/",
   },
+
   {
     title: "常永 TOKOWA",
     category: "Web制作",
