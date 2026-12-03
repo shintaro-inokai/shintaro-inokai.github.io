@@ -23,7 +23,7 @@ export const works: Work[] = [
     tech: ["HTML / CSS", "JavaScript"],
     year: 2026,
     image: "images/clinic.png",
-    url: "https://shintaro-inokai.github.io/sample-sites/",
+    url: "https://shintaro-inokai.github.io/sample-sites/clinic.html",
   },
   {
     title: "間取設計室",
@@ -33,7 +33,7 @@ export const works: Work[] = [
     tech: ["HTML / CSS", "JavaScript"],
     year: 2026,
     image: "images/madori.png",
-    url: "https://shintaro-inokai.github.io/sample-sites/",
+    url: "https://shintaro-inokai.github.io/sample-sites/madori.html",
   },
   {
     title: "キザミ",
@@ -43,7 +43,7 @@ export const works: Work[] = [
     tech: ["HTML / CSS", "JavaScript"],
     year: 2026,
     image: "images/kizami.png",
-    url: "https://shintaro-inokai.github.io/sample-sites/",
+    url: "https://shintaro-inokai.github.io/sample-sites/kizami.html",
   },
   {
     title: "炭火焼肉 ひのこ亭",
@@ -53,7 +53,7 @@ export const works: Work[] = [
     tech: ["HTML / CSS", "JavaScript"],
     year: 2026,
     image: "images/yakiniku.png",
-    url: "https://shintaro-inokai.github.io/sample-sites/",
+    url: "https://shintaro-inokai.github.io/sample-sites/yakiniku.html",
   },
   {
     title: "常永 TOKOWA",
@@ -63,7 +63,7 @@ export const works: Work[] = [
     tech: ["HTML / CSS", "JavaScript"],
     year: 2026,
     image: "images/tokowa.png",
-    url: "https://shintaro-inokai.github.io/sample-sites/",
+    url: "https://shintaro-inokai.github.io/sample-sites/tokowa.html",
   },
 
   {
