@@ -2,6 +2,7 @@ import "./style.css";
 import { config } from "./config";
 import { works, type Work } from "./works";
 
+
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
 const escape = (s: string) =>
