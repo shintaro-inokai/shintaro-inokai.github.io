@@ -71,11 +71,12 @@ export const works: Work[] = [
   {
     title: "ツミアゲ",
     category: "アプリ開発",
-    summary: "勉強時間を記録するWebアプリ",
-    description: "Google Apps Script で制作。勉強時間を記録し、スプレッドシートに保存します。",
-    tech: ["Google Apps Script", "JavaScript", "HTML / CSS"],
+    summary: "勉強時間を記録するWebアプリ(ポモドーロタイマー付き)",
+    description: "Google Apps Script で制作。勉強時間を記録してスプレッドシートに保存します。25分集中・5分休憩のポモドーロタイマーは、「終わる時刻 − 今の時刻」で残り時間を計算するので、スマホの画面を消していても時間がずれません。",
+    tech: ["Google Apps Script", "JavaScript", "HTML / CSS", "Web Audio API"],
     year: 2026,
     image: "images/tsumiage.png",
+    repo: "https://github.com/shintaro-inokai/tsumiage-gas",
     url: "https://script.google.com/macros/s/AKfycbz1AL067-q2Dk0vEh9Mg4w1sK5nCJqkUT249shULJ6-fvfX11mUsnNiFtfuXPQtfG2v/exec",
   },
 
